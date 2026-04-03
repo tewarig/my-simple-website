@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Me</title>
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #f0f4f8;
+      font-family: sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 16px;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+      padding: 48px 64px;
+      max-width: 680px;
+      width: 100%;
+    }
+
+    nav {
+      display: flex;
+      gap: 24px;
+      margin-bottom: 40px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #718096;
+      font-size: 0.95rem;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    nav a:hover,
+    nav a.active {
+      color: #1a202c;
+    }
+
+    h1 {
+      font-size: 2rem;
+      color: #1a202c;
+      margin-bottom: 16px;
+    }
+
+    .bio {
+      color: #718096;
+      font-size: 1rem;
+      line-height: 1.7;
+      margin-bottom: 36px;
+    }
+
+    .skills-heading {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: #1a202c;
+      margin-bottom: 16px;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .badge {
+      background-color: #edf2f7;
+      color: #2d3748;
+      font-size: 0.875rem;
+      font-weight: 500;
+      padding: 6px 16px;
+      border-radius: 999px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html" class="active">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="projects.html">Projects</a>
+    </nav>
+
+    <h1>About Me</h1>
+
+    <p class="bio">
+      I'm a passionate developer who loves building clean, user-friendly web experiences.
+      With a background spanning both design and engineering, I enjoy turning ideas into
+      polished, functional products. When I'm not coding, you'll find me exploring new
+      technologies and contributing to open-source projects.
+    </p>
+
+    <p class="skills-heading">Skills</p>
+    <div class="skills">
+      <span class="badge">HTML &amp; CSS</span>
+      <span class="badge">JavaScript</span>
+      <span class="badge">React</span>
+      <span class="badge">Node.js</span>
+      <span class="badge">UI/UX Design</span>
+    </div>
+  </div>
+</body>
+</html>

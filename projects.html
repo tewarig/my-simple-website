@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #f0f4f8;
+      font-family: sans-serif;
+      padding: 40px 16px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 48px 64px;
+      box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+      width: 100%;
+      max-width: 800px;
+    }
+
+    nav {
+      display: flex;
+      gap: 24px;
+      margin-bottom: 40px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #718096;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: #1a202c;
+    }
+
+    nav a.active {
+      color: #1a202c;
+      font-weight: 600;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      color: #1a202c;
+      margin-bottom: 32px;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 24px;
+    }
+
+    .project-card {
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .project-card h2 {
+      font-size: 1.1rem;
+      color: #1a202c;
+    }
+
+    .project-card p {
+      color: #718096;
+      font-size: 0.95rem;
+      line-height: 1.6;
+      flex: 1;
+    }
+
+    .project-card a {
+      display: inline-block;
+      text-decoration: none;
+      color: #1a202c;
+      font-size: 0.9rem;
+      font-weight: 600;
+      border: 1px solid #e2e8f0;
+      border-radius: 6px;
+      padding: 8px 16px;
+      text-align: center;
+      transition: background 0.2s, border-color 0.2s;
+    }
+
+    .project-card a:hover {
+      background: #f0f4f8;
+      border-color: #cbd5e0;
+    }
+
+    @media (max-width: 600px) {
+      .card {
+        padding: 36px 24px;
+      }
+
+      .projects-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="projects.html" class="active">Projects</a>
+    </nav>
+
+    <h1>My Projects</h1>
+
+    <div class="projects-grid">
+      <div class="project-card">
+        <h2>Portfolio Website</h2>
+        <p>A personal site built with HTML and CSS to showcase my work and connect with others online.</p>
+        <a href="#">View</a>
+      </div>
+
+      <div class="project-card">
+        <h2>Weather Dashboard</h2>
+        <p>A simple app that fetches real-time weather data and displays forecasts in a clean, readable layout.</p>
+        <a href="#">View</a>
+      </div>
+
+      <div class="project-card">
+        <h2>Task Manager</h2>
+        <p>A lightweight to-do app with drag-and-drop support to help organize tasks by priority and deadline.</p>
+        <a href="#">View</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
